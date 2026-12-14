@@ -1,0 +1,11 @@
+{
+    "idf.currentSetup": "D:\\esp\\esp-idf",
+    "idf.customExtraVars": {
+        "IDF_TOOLS_PATH": "D:\\esp\\.espressif"
+    },
+    "idf.port": "COM4",
+    "idf.flashType": "UART",
+    "idf.flashBaudRate": "921600",
+    "idf.monitorBaudRate": "115200",
+    "idf.saveBeforeBuild": true
+}

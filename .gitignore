@@ -1,0 +1,17 @@
+# Python 虚拟环境
+.venv/
+
+# ESP-IDF 编译产物
+build/
+.cache/
+managed_components/
+sdkconfig.old
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
